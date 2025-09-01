@@ -1,0 +1,1091 @@
+[
+  { "x": 0, "y": 0, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 1, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 2, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 3, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 4, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 5, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 6, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 7, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 8, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 9, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 10, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 11, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 12, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 13, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 14, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 15, "orientation": [false, true, false, false] },
+  { "x": 0, "y": 16, "orientation": [false, false, false, false] },
+  { "x": 0, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 1, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 1,
+    "y": 1,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 2,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 3,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 1, "y": 4, "orientation": [true, false, true, false] },
+  {
+    "x": 1,
+    "y": 5,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 6,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 1, "y": 7, "orientation": [true, true, true, false] },
+  {
+    "x": 1,
+    "y": 8,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 9,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 1, "y": 10, "orientation": [true, false, false, false] },
+  { "x": 1, "y": 11, "orientation": [false, true, true, false] },
+  {
+    "x": 1,
+    "y": 12,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 13,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 14,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 1,
+    "y": 15,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 1, "y": 16, "orientation": [true, false, false, false] },
+  { "x": 1, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 2, "y": 0, "orientation": [false, false, false, false] },
+  { "x": 2, "y": 1, "orientation": [false, true, false, true] },
+  { "x": 2, "y": 2, "orientation": [false, true, true, true] },
+  {
+    "x": 2,
+    "y": 3,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 4, "orientation": [true, false, true, false] },
+  {
+    "x": 2,
+    "y": 5,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 6, "orientation": [true, true, true, true] },
+  {
+    "x": 2,
+    "y": 7,
+    "orientation": [false, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 8, "orientation": [true, true, true, true] },
+  {
+    "x": 2,
+    "y": 9,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 10, "orientation": [true, true, true, false] },
+  {
+    "x": 2,
+    "y": 11,
+    "orientation": [false, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 12, "orientation": [true, false, true, true] },
+  {
+    "x": 2,
+    "y": 13,
+    "orientation": [false, true, false, true],
+    "nature": "HOSPITAL"
+  },
+  { "x": 2, "y": 14, "orientation": [true, false, true, true] },
+  {
+    "x": 2,
+    "y": 15,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 2, "y": 16, "orientation": [true, true, false, false] },
+  { "x": 2, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 3, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 3,
+    "y": 1,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 2,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 3,
+    "orientation": [true, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 3, "y": 4, "orientation": [true, false, true, false] },
+  {
+    "x": 3,
+    "y": 5,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 6,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 7,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 8,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 9,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 10,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 11,
+    "orientation": [true, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 3, "y": 12, "orientation": [true, false, true, false] },
+  {
+    "x": 3,
+    "y": 13,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 3, "y": 14, "orientation": [true, false, true, false] },
+  {
+    "x": 3,
+    "y": 15,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 3,
+    "y": 16,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 3, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 4, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 4,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 2, "orientation": [true, false, true, true] },
+  {
+    "x": 4,
+    "y": 3,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 4, "orientation": [true, false, false, false] },
+  { "x": 4, "y": 5, "orientation": [false, true, false, true] },
+  { "x": 4, "y": 6, "orientation": [false, true, false, true] },
+  { "x": 4, "y": 7, "orientation": [false, true, true, true] },
+  {
+    "x": 4,
+    "y": 8,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 9, "orientation": [true, true, false, true] },
+  { "x": 4, "y": 10, "orientation": [false, false, true, true] },
+  {
+    "x": 4,
+    "y": 11,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 12, "orientation": [true, true, true, false] },
+  {
+    "x": 4,
+    "y": 13,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 14, "orientation": [true, true, false, false] },
+  { "x": 4, "y": 15, "orientation": [false, false, true, true] },
+  {
+    "x": 4,
+    "y": 16,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 4, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 5, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 5,
+    "y": 1,
+    "orientation": [false, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 5, "y": 2, "orientation": [true, false, true, false] },
+  {
+    "x": 5,
+    "y": 3,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 5, "y": 4, "orientation": [true, false, true, false] },
+  {
+    "x": 5,
+    "y": 5,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 6,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 7,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 8,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 9,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 5, "y": 10, "orientation": [true, false, true, false] },
+  {
+    "x": 5,
+    "y": 11,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 12,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 13,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 5,
+    "y": 14,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 5, "y": 15, "orientation": [true, false, true, false] },
+  {
+    "x": 5,
+    "y": 16,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 5, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 6, "y": 0, "orientation": [false, false, false, false] },
+  { "x": 6, "y": 1, "orientation": [false, true, false, true] },
+  { "x": 6, "y": 2, "orientation": [false, false, true, false] },
+  {
+    "x": 6,
+    "y": 3,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 4, "orientation": [true, true, false, false] },
+  { "x": 6, "y": 5, "orientation": [false, false, true, true] },
+  {
+    "x": 6,
+    "y": 6,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 7, "orientation": [true, true, false, true] },
+  { "x": 6, "y": 8, "orientation": [false, false, true, true] },
+  {
+    "x": 6,
+    "y": 9,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 10, "orientation": [true, false, false, false] },
+  { "x": 6, "y": 11, "orientation": [false, true, true, true] },
+  {
+    "x": 6,
+    "y": 12,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 13, "orientation": [true, false, true, true] },
+  {
+    "x": 6,
+    "y": 14,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 15, "orientation": [true, false, true, false] },
+  {
+    "x": 6,
+    "y": 16,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 6, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 7, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 7,
+    "y": 1,
+    "orientation": [false, true, false, false],
+    "nature": "GOLF"
+  },
+  { "x": 7, "y": 2, "orientation": [true, false, true, false] },
+  {
+    "x": 7,
+    "y": 3,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 7,
+    "y": 4,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 7, "y": 5, "orientation": [true, true, true, false] },
+  {
+    "x": 7,
+    "y": 6,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 7,
+    "y": 7,
+    "orientation": [true, true, false, false],
+    "nature": "BOOKSHOP"
+  },
+  { "x": 7, "y": 8, "orientation": [true, true, true, false] },
+  {
+    "x": 7,
+    "y": 9,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 7, "y": 10, "orientation": [true, false, true, false] },
+  {
+    "x": 7,
+    "y": 11,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 7,
+    "y": 12,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 7, "y": 13, "orientation": [true, true, true, false] },
+  {
+    "x": 7,
+    "y": 14,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 7, "y": 15, "orientation": [true, true, true, false] },
+  {
+    "x": 7,
+    "y": 16,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 7, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 8, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 8,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 8, "y": 2, "orientation": [true, true, true, false] },
+  {
+    "x": 8,
+    "y": 3,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 8, "y": 4, "orientation": [true, false, true, true] },
+  {
+    "x": 8,
+    "y": 5,
+    "orientation": [false, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 8, "y": 6, "orientation": [true, true, true, true] },
+  {
+    "x": 8,
+    "y": 7,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 8,
+    "y": 8,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 8,
+    "y": 9,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 8, "y": 10, "orientation": [true, true, false, false] },
+  { "x": 8, "y": 11, "orientation": [false, true, false, true] },
+  { "x": 8, "y": 12, "orientation": [false, false, true, true] },
+  {
+    "x": 8,
+    "y": 13,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 8,
+    "y": 14,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 8,
+    "y": 15,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 8,
+    "y": 16,
+    "orientation": [true, false, false, true],
+    "nature": "SCHOOL"
+  },
+  { "x": 8, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 9, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 9,
+    "y": 1,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 9,
+    "y": 2,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 9,
+    "y": 3,
+    "orientation": [true, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 4, "orientation": [true, true, true, false] },
+  {
+    "x": 9,
+    "y": 5,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 9,
+    "y": 6,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 7, "orientation": [true, false, true, true] },
+  {
+    "x": 9,
+    "y": 8,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 9, "orientation": [true, false, true, true] },
+  {
+    "x": 9,
+    "y": 10,
+    "orientation": [false, false, true, false],
+    "nature": "LAB"
+  },
+  {
+    "x": 9,
+    "y": 11,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 12, "orientation": [true, true, true, false] },
+  {
+    "x": 9,
+    "y": 13,
+    "orientation": [false, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 14, "orientation": [true, true, true, true] },
+  {
+    "x": 9,
+    "y": 15,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 9, "y": 16, "orientation": [true, true, false, true] },
+  { "x": 9, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 10, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 10,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 2, "orientation": [true, false, true, true] },
+  {
+    "x": 10,
+    "y": 3,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 10,
+    "y": 4,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 5, "orientation": [true, true, true, true] },
+  {
+    "x": 10,
+    "y": 6,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 7, "orientation": [true, true, true, false] },
+  {
+    "x": 10,
+    "y": 8,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 9, "orientation": [true, true, false, false] },
+  { "x": 10, "y": 10, "orientation": [false, true, true, true] },
+  {
+    "x": 10,
+    "y": 11,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 10,
+    "y": 12,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 13, "orientation": [true, false, true, true] },
+  {
+    "x": 10,
+    "y": 14,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 10,
+    "y": 15,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 10,
+    "y": 16,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 10, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 11, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 11,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 11, "y": 2, "orientation": [true, true, false, false] },
+  { "x": 11, "y": 3, "orientation": [false, true, true, true] },
+  {
+    "x": 11,
+    "y": 4,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 5,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 6,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 7,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 8,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 9,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 10,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 11,
+    "y": 11,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 11, "y": 12, "orientation": [true, true, false, true] },
+  { "x": 11, "y": 13, "orientation": [false, true, true, false] },
+  {
+    "x": 11,
+    "y": 14,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 11, "y": 15, "orientation": [true, true, false, true] },
+  { "x": 11, "y": 16, "orientation": [false, true, false, true] },
+  { "x": 11, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 12, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 12,
+    "y": 1,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 2,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 3,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 12, "y": 4, "orientation": [true, false, true, true] },
+  {
+    "x": 12,
+    "y": 5,
+    "orientation": [false, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 12, "y": 6, "orientation": [true, false, true, true] },
+  {
+    "x": 12,
+    "y": 7,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 12, "y": 8, "orientation": [true, false, false, true] },
+  { "x": 12, "y": 9, "orientation": [false, false, true, true] },
+  {
+    "x": 12,
+    "y": 10,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 12, "y": 11, "orientation": [true, true, true, true] },
+  {
+    "x": 12,
+    "y": 12,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 13,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 14,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 15,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 12,
+    "y": 16,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 12, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 13, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 13,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 13, "y": 2, "orientation": [true, false, true, true] },
+  {
+    "x": 13,
+    "y": 3,
+    "orientation": [false, false, false, true],
+    "nature": "HOSPITAL"
+  },
+  { "x": 13, "y": 4, "orientation": [true, false, false, false] },
+  { "x": 13, "y": 5, "orientation": [false, true, false, true] },
+  { "x": 13, "y": 6, "orientation": [false, true, true, false] },
+  {
+    "x": 13,
+    "y": 7,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 13, "y": 8, "orientation": [true, true, false, false] },
+  { "x": 13, "y": 9, "orientation": [false, false, true, false] },
+  {
+    "x": 13,
+    "y": 10,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 13,
+    "y": 11,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 13,
+    "y": 12,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 13, "y": 13, "orientation": [true, true, false, true] },
+  { "x": 13, "y": 14, "orientation": [false, true, false, true] },
+  { "x": 13, "y": 15, "orientation": [false, true, true, true] },
+  {
+    "x": 13,
+    "y": 16,
+    "orientation": [false, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 13, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 14, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 14,
+    "y": 1,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 14, "y": 2, "orientation": [true, true, false, false] },
+  { "x": 14, "y": 3, "orientation": [false, true, false, true] },
+  { "x": 14, "y": 4, "orientation": [false, true, true, false] },
+  {
+    "x": 14,
+    "y": 5,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 14,
+    "y": 6,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 14,
+    "y": 7,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 14,
+    "y": 8,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 14, "y": 9, "orientation": [true, true, true, false] },
+  {
+    "x": 14,
+    "y": 10,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 14, "y": 11, "orientation": [true, false, false, true] },
+  { "x": 14, "y": 12, "orientation": [false, true, true, true] },
+  {
+    "x": 14,
+    "y": 13,
+    "orientation": [false, true, true, false],
+    "nature": "BOOKSHOP"
+  },
+  {
+    "x": 14,
+    "y": 14,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 14,
+    "y": 15,
+    "orientation": [true, true, false, false],
+    "nature": "PATH"
+  },
+  { "x": 14, "y": 16, "orientation": [true, false, false, true] },
+  { "x": 14, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 15, "y": 0, "orientation": [false, false, true, false] },
+  {
+    "x": 15,
+    "y": 1,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 2,
+    "orientation": [true, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 3,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 4,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 5,
+    "orientation": [true, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 15, "y": 6, "orientation": [true, true, false, true] },
+  { "x": 15, "y": 7, "orientation": [false, false, true, true] },
+  {
+    "x": 15,
+    "y": 8,
+    "orientation": [false, true, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 9,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 10,
+    "orientation": [true, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 15, "y": 11, "orientation": [true, true, true, false] },
+  {
+    "x": 15,
+    "y": 12,
+    "orientation": [false, true, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 15,
+    "y": 13,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 15, "y": 14, "orientation": [true, true, true, true] },
+  {
+    "x": 15,
+    "y": 15,
+    "orientation": [false, true, false, true],
+    "nature": "PATH"
+  },
+  { "x": 15, "y": 16, "orientation": [true, true, false, false] },
+  { "x": 15, "y": 17, "orientation": [false, false, false, false] },
+  { "x": 16, "y": 0, "orientation": [false, false, false, false] },
+  { "x": 16, "y": 1, "orientation": [false, false, true, true] },
+  {
+    "x": 16,
+    "y": 2,
+    "orientation": [false, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 16, "y": 3, "orientation": [true, false, false, true] },
+  { "x": 16, "y": 4, "orientation": [false, false, true, true] },
+  {
+    "x": 16,
+    "y": 5,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 16,
+    "y": 6,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 16, "y": 7, "orientation": [true, false, true, false] },
+  {
+    "x": 16,
+    "y": 8,
+    "orientation": [false, false, false, true],
+    "nature": "BANK"
+  },
+  { "x": 16, "y": 9, "orientation": [true, false, true, true] },
+  {
+    "x": 16,
+    "y": 10,
+    "orientation": [false, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 16,
+    "y": 11,
+    "orientation": [true, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 16,
+    "y": 12,
+    "orientation": [true, false, false, true],
+    "nature": "PATH"
+  },
+  { "x": 16, "y": 13, "orientation": [true, false, true, true] },
+  {
+    "x": 16,
+    "y": 14,
+    "orientation": [false, false, true, false],
+    "nature": "PATH"
+  },
+  {
+    "x": 16,
+    "y": 15,
+    "orientation": [true, false, true, true],
+    "nature": "PATH"
+  },
+  {
+    "x": 16,
+    "y": 16,
+    "orientation": [true, false, false, false],
+    "nature": "PATH"
+  },
+  { "x": 16, "y": 17, "orientation": [true, false, false, false] },
+  { "x": 17, "y": 0, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 1, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 2, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 3, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 4, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 5, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 6, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 7, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 8, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 9, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 10, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 11, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 12, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 13, "orientation": [false, false, false, false] },
+  { "x": 17, "y": 14, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 15, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 16, "orientation": [false, false, false, true] },
+  { "x": 17, "y": 17, "orientation": [false, false, false, false] }
+]

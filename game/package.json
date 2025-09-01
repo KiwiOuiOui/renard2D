@@ -1,0 +1,40 @@
+{
+	"name": "Game Engine - KiwiOuiOui",
+	"version": "0.0.0",
+	"description": "KiwiOuiOui's canvas game engine",
+	"scripts": {
+		"test": "echo \"package.json ok\"",
+		"dev": "webpack serve --open --config webpack_conf/webpack.dev.js",
+		"package": "webpack --config webpack_conf/webpack.prod.js",
+		"start": "http-server -p 31512 dist"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/KiwiOuiOui/repo.git"
+	},
+	"keywords": [
+		"gamejam",
+		"webdev",
+		"js",
+		"gamedev"
+	],
+	"author": "Quentin BOULIC-MAILLARD",
+	"license": "GPL3.0",
+	"bugs": {
+		"url": "https://github.com/KiwiOuiOui/repo/issues"
+	},
+	"homepage": "https://github.com/KiwiOuiOui/repo#readme",
+	"devDependencies": {
+		"@babel/core": "^7.13.16",
+		"babel-loader": "^8.2.2",
+		"clean-webpack-plugin": "^4.0.0-alpha.0",
+		"css-loader": "^6.9.0",
+		"file-loader": "^6.2.0",
+		"html-webpack-plugin": "^5.3.1",
+		"http-server": "^14.1.1",
+		"style-loader": "^2.0.0",
+		"webpack": "^5.35.1",
+		"webpack-cli": "^4.6.0",
+		"webpack-dev-server": "^3.11.2"
+	}
+}
